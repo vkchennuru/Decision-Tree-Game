@@ -1,0 +1,6 @@
+{
+  "name": "Decision Tree Quest",
+  "description": "Interactive, browser-based gamified educational app for teaching Decision Tree Classification in Supervised Machine Learning with classroom activities, formative assessment, and academic evidence generation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
